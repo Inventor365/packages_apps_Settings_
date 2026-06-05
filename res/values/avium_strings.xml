@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2025-2026 The AviumUI Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Avium custom strings -->
+    <string name="avium_device_info_title">Device Info</string>
+    <string name="avium_ram">RAM</string>
+    <string name="avium_processor">Processor</string>
+    <string name="avium_phone_model">Phone Model</string>
+    <string name="avium_android_version">Android Version</string>
+    <string name="avium_storage">Storage</string>
+    <string name="avium_system_version">System Version</string>
+    <string name="avium_screen_resolution">Screen Resolution</string>
+    <string name="avium_maintainer_info_title">About &amp; Maintainership</string>
+    <string name="avium_maintainer">Maintainer</string>
+    <string name="avium_kernel_version">Kernel Version</string>
+    <string name="avium_official_status">Build Type</string>
+    <!-- Swipe to screenshot -->
+    <string name="swipe_to_screenshot_title">Swipe to screenshot</string>
+    <string name="swipe_to_screenshot_summary">Swipe 3 fingers down the screen to take a screenshot</string>
+    <!-- Per-app volume -->
+    <string name="app_volume">App volume</string>
+    <string name="app_volume_title">Per-app volume control</string>
+    <string name="app_volume_summary">Show per-app volume button into volume dialog</string>
+    <!-- Keybox Data -->
+    <string name="keybox_data_title">Select keybox XML to spoof</string>
+    <string name="keybox_data_summary">Select keybox XML used for key attestation spoofing for all apps system wide. Click the delete button in order to reset the keybox data values used by the system.</string>
+
+    <!-- Pif Data -->
+    <string name="pif_data_title">Select PIF JSON to spoof</string>
+    <string name="pif_data_summary">Select PIF JSON used for prop attestation spoofing for google mobile services and play store. Click the delete button in order to reset the PIF data props and use dynamic PIF props which are used by default.</string>
+    <!-- Google Photos Spoof -->
+    <string name="google_photos_spoof_title">Unlimited Google Photos storage</string>
+    <string name="google_photos_spoof_summary">Spoof the Google Photos app as a Pixel XL for unlimited backup in original quality</string>
+
+    <!-- Auto VBMeta fix -->
+    <string name="auto_vbmeta_fix_title">Autofix VBMeta detection</string>
+    <string name="auto_vbmeta_fix_summary">Automatically fix misaligned VBMeta properties to improve Play Integrity status</string>
+</resources>
