@@ -35,18 +35,12 @@
     <string name="app_volume">App volume</string>
     <string name="app_volume_title">Per-app volume control</string>
     <string name="app_volume_summary">Show per-app volume button into volume dialog</string>
+
     <!-- Keybox Data -->
-    <string name="keybox_data_title">Select keybox XML to spoof</string>
-    <string name="keybox_data_summary">Select keybox XML used for key attestation spoofing for all apps system wide. Click the delete button in order to reset the keybox data values used by the system.</string>
+    <string name="keybox_data_title">Configure keybox XML</string>
+    <string name="keybox_data_summary">Configure system-wide key attestation spoofing. Tap Delete to reset to defaults.</string>
 
     <!-- Pif Data -->
-    <string name="pif_data_title">Select PIF JSON to spoof</string>
-    <string name="pif_data_summary">Select PIF JSON used for prop attestation spoofing for google mobile services and play store. Click the delete button in order to reset the PIF data props and use dynamic PIF props which are used by default.</string>
-    <!-- Google Photos Spoof -->
-    <string name="google_photos_spoof_title">Unlimited Google Photos storage</string>
-    <string name="google_photos_spoof_summary">Spoof the Google Photos app as a Pixel XL for unlimited backup in original quality</string>
-
-    <!-- Auto VBMeta fix -->
-    <string name="auto_vbmeta_fix_title">Autofix VBMeta detection</string>
-    <string name="auto_vbmeta_fix_summary">Automatically fix misaligned VBMeta properties to improve Play Integrity status</string>
+    <string name="pif_data_title">Configure PIF JSON</string>
+    <string name="pif_data_summary">Configure PIF JSON used to spoof properties for GMS and the Play Store. Tap Delete to revert to dynamic defaults.</string>
 </resources>
