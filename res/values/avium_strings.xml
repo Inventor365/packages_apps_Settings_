@@ -43,4 +43,12 @@
     <!-- Pif Data -->
     <string name="pif_data_title">Configure PIF JSON</string>
     <string name="pif_data_summary">Configure PIF JSON used to spoof properties for GMS and the Play Store. Tap Delete to revert to dynamic defaults.</string>
+
+    <!-- Google Photos Spoof -->
+    <string name="google_photos_spoof_title">Google Photos spoof</string>
+    <string name="google_photos_spoof_summary">Spoof your device as a Pixel XL for unlimited Google Photos storage</string>
+
+    <!-- Auto VBMeta Fix -->
+    <string name="auto_vbmeta_fix_title">Auto vbmeta fix</string>
+    <string name="auto_vbmeta_fix_summary">Automatically update verified boot hash on boot to bypass verification issues</string>
 </resources>
