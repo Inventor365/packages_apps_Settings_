@@ -158,6 +158,30 @@
                    android:value="com.android.settings.Settings$UserAspectRatioAppListActivity"/>
             <intent android:action="android.settings.MANAGE_USER_ASPECT_RATIO_SETTINGS"/>
         </Preference>
+
+        <com.android.settings.development.KeyboxDataPreference
+            android:key="keybox_data_setting"
+            android:title="@string/keybox_data_title"
+            android:summary="@string/keybox_data_summary"
+            android:defaultValue=""/>
+
+        <com.android.settings.development.PifDataPreference
+            android:key="pif_data_setting"
+            android:title="@string/pif_data_title"
+            android:summary="@string/pif_data_summary"
+            android:defaultValue=""/>
+
+        <androidx.preference.SwitchPreference
+            android:key="google_photos_spoof"
+            android:title="@string/google_photos_spoof_title"
+            android:summary="@string/google_photos_spoof_summary"
+            android:defaultValue="true"/>
+
+        <androidx.preference.SwitchPreference
+            android:key="auto_vbmeta_fix"
+            android:title="@string/auto_vbmeta_fix_title"
+            android:summary="@string/auto_vbmeta_fix_summary"
+            android:defaultValue="true"/>
     </PreferenceCategory>
 
 </PreferenceScreen>
