@@ -46,8 +46,6 @@
     }</string>
     <!-- [CHAR LIMIT=NONE] Device Info screen. Confirmation that developer settings are enabled -->
     <string name="show_dev_on_cm">You have enabled development settings!</string>
-    <!-- [CHAR LIMIT=NONE] Device Info screen. Okay we get it, stop pressing, you already have it on -->
-    <string name="show_dev_already_cm">No need, you have already enabled development settings.</string>
 
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">Tap to sleep</string>
@@ -80,12 +78,6 @@
     <string name="lockpattern_settings_enable_error_path_title">Show pattern error</string>
     <!-- Whether the dots will be drawn when using the lockscreen pattern -->
     <string name="lockpattern_settings_enable_dots_title">Show pattern dots</string>
-
-    <!-- Max refresh rate -->
-    <string name="max_refresh_rate_title">Peak refresh rate</string>
-
-    <!-- Min refresh rate -->
-    <string name="min_refresh_rate_title">Minimum refresh rate</string>
 
     <!-- Message shown in fingerprint enrollment dialog to locate the sensor -->
     <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Locate the fingerprint sensor on the front of your tablet.</string>
@@ -186,6 +178,9 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="battery_maximum_capacity_not_available" translatable="false">@string/battery_cycle_count_not_available</string>
 
+    <!-- Cycle through ringer modes gesture -->
+    <string name="prevent_ringing_option_cycle">Cycle through modes</string>
+    <string name="prevent_ringing_option_cycle_summary">On (cycle through modes)</string>
     <string name="gms_enabled_title">Google services</string>
     <string name="wellbeing_title">Digital wellbeing</string>
 
@@ -238,9 +233,6 @@
     <!-- ReVanced -->
     <string name="revan_toggle_title">ReVanced Integration</string>
     <string name="revan_toggle_summary">Use ReVanced variants of YouTube and YT Music instead of stock apps</string>
-<<<<<<< HEAD
-    <string name="revan_restart_to_apply">Restart to apply changes</string>
-=======
     <string name="revan_restart_dialog_title">Restart device?</string>
     <string name="revan_restart_dialog_message">Restart now to apply this change.</string>
     <string name="revan_restart_now">Restart now</string>
@@ -250,5 +242,4 @@
     <string name="language_picker_page">Language picker page</string>
     <string name="search_region">Search regions</string>
     <string name="search_region_page">Search region page</string>
->>>>>>> e2cb55331c7 (Settings: Optimize ReVanced toggle)
 </resources>
